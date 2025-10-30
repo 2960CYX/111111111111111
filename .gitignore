@@ -1,0 +1,33 @@
+# 全局忽略可重装依赖与构建产物（适用于所有子项目）
+
+# 依赖目录
+**/node_modules/
+**/.pnpm/
+
+# 构建/缓存产物
+**/dist/
+**/build/
+**/.cache/
+**/.vite/
+**/.nuxt/
+**/.next/
+**/coverage/
+**/logs/
+**/*.log
+
+# Java/Maven/Gradle
+**/target/
+**/.gradle/
+
+# Cypress 输出
+**/cypress/screenshots/
+**/cypress/videos/
+
+# IDE/OS 杂项
+**/.idea/
+**/.DS_Store
+
+# 重要锁文件不要忽略（确保可重复安装）
+!**/pnpm-lock.yaml
+!**/package-lock.json
+!**/yarn.lock
